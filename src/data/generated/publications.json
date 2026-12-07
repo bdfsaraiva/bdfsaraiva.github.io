@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T17:56:43.004Z",
+  "updatedAt": "2026-12-07T18:00:21.364Z",
   "items": [
     {
       "id": "W7154743419",
@@ -28,7 +28,8 @@
       ],
       "doi": "10.5281/zenodo.19630573",
       "links": {
-        "doi": "https://doi.org/10.5281/zenodo.19630573"
+        "doi": "https://doi.org/10.5281/zenodo.19630573",
+        "pdf": "https://zenodo.org/records/19630574/files/crescine-wp7-deliverable-t71-final.pdf"
       },
       "citations": 0,
       "bibtex": "@article{pita2026deliverable,\n  doi = {10.5281/ZENODO.19630573},\n  url = {https://zenodo.org/doi/10.5281/zenodo.19630573},\n  author = {Marques Pita, Manuel and Martins, Mauricio and Saraiva, Bruno and Pirola, Zuil},\n  title = {Deliverable D7.1 Personas dashboard: CineFlux MVP},\n  publisher = {Zenodo},\n  year = {2026},\n  copyright = {Creative Commons Attribution 4.0 International}\n}"
@@ -153,7 +154,8 @@
       ],
       "doi": "10.5281/zenodo.17829235",
       "links": {
-        "doi": "https://doi.org/10.5281/zenodo.17829235"
+        "doi": "https://doi.org/10.5281/zenodo.17829235",
+        "pdf": "https://zenodo.org/records/17829236/files/CresCine_FIDA%20Data%20paper.pdf"
       },
       "citations": 2,
       "abstract": "The Film Industry Data Repository (FIDA) is a lifecycle-wide, multi-source database developed by the CresCine consortium1 to address the persistent data scarcity facing Europe’s small and mid-sized film markets. Built on a scalable Databricks architecture and structured through a medallion pipeline (Bronze–Silver–Gold), FIDA integrates heterogeneous datasets covering production metadata, festival circulation, theatrical distribution (showtimes, admissions, box-office), streaming availability, television programming, and socio-economic context. Data from public and open infrastructures (TMDB, Wikidata, Lumiere, World Bank), institutional partners (Cinando, European Audiovisual Observatory), and selected commercial providers (International Showtimes, UsherU, media-press.tv) are cleaned, harmonised, and linked through an internal identifier (CresCine ID) using deterministic and fuzzy-matching techniques. The resulting star-schema repository enables cross-window, cross-territory analysis of European films with a granularity not previously available, especially for countries underrepresented in commercial analytics services. FIDA is disseminated through interactive analytical dashboards and simulation tools, supported by the release of specialised aggregated datasets that comply with licensing restrictions. Designed for long-term sustainability and interoperability, FIDA provides a durable evidence base for researchers, policymakers, and industry stakeholders seeking to understand and strengthen European film circulation, performance, and public value creation.",
