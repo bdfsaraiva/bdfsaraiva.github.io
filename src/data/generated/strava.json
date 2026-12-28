@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-07T18:00:23.247Z",
+  "updatedAt": "2026-12-28T15:15:25.687Z",
   "stats": {
     "year": 2026,
     "ytd": {
-      "count": 34,
-      "distanceKm": 1998,
-      "elevationM": 15646,
-      "movingHours": 82
+      "count": 35,
+      "distanceKm": 2207,
+      "elevationM": 17081,
+      "movingHours": 89
     },
     "all": {
-      "count": 51,
-      "distanceKm": 2462,
-      "elevationM": 18521,
-      "movingHours": 112
+      "count": 52,
+      "distanceKm": 2670,
+      "elevationM": 19956,
+      "movingHours": 119
     },
-    "longestRideKm": 134,
+    "longestRideKm": 209,
     "biggestClimbM": 381
   }
 }
